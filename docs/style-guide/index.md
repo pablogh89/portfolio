@@ -5,5 +5,6 @@ Everyone has their writing style; some are better suited to write documentation 
 Follow these links to learn about the guidelines regarding each scenario:
 
 - [**General Guidelines**](general.md)
+- [**Marketing Principles**](marketing.md)
 - [**List Guidelines**](lists.md)
 - [**API Docs Description Guidelines**](api-description-guide.md)

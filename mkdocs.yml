@@ -177,5 +177,6 @@ nav:
   - Style Guide:
     - style-guide/index.md
     - General Guidelines: style-guide/general.md
+    - Marketing Principles: style-guide/marketing.md
     - Lists: style-guide/lists.md
     - API Docs Descriptions: style-guide/api-description-guide.md
