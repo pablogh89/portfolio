@@ -19,12 +19,11 @@
 # IN THE SOFTWARE.
 
 # Project information
-site_name: Documentation Portfolio
-site_url: https://squidfunk.github.io/mkdocs-material/
+site_name: Pablo Luis Gómez Hernández
+site_url: https://pablogh89.github.io/
 site_author: Pablo Luis Gómez
 site_description: >-
-  Welcome to my documentation portfolio.
-  Here you can find some text samples to review my writing style.
+  Live technical writing portfolio of Pablo Luis Gómez Hernández, a Technical Writer with a Software Engineering background specializing in API documentation, developer portals, docs-as-code workflows, and editorial standards.
 
 # Repository
 repo_name: portfolio
@@ -39,8 +38,6 @@ theme:
   custom_dir: material/overrides
   features:
     - announce.dismiss
-    - content.action.edit
-    - content.action.view
     - content.code.annotate
     - content.code.copy
     # - content.code.select
@@ -81,8 +78,7 @@ theme:
     text: Roboto
     code: Roboto Mono
   favicon: assets/favicon.png
-  icon:
-    logo: logo
+  logo: assets/images/LogoPLGH.svg
 
 # Plugins
 plugins:
@@ -109,9 +105,6 @@ hooks:
 extra:
   annotate:
     json: [.s2]
-  analytics:
-    provider: google
-    property: !ENV GOOGLE_ANALYTICS_KEY
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/pablogh89
