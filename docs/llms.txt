@@ -1,0 +1,22 @@
+# Pablo Luis Gómez Hernández — Technical Writing Portfolio
+
+> Live technical writing portfolio of Pablo Luis Gómez Hernández, a Technical Writer with a Software Engineering background specializing in API documentation, developer portals, docs-as-code workflows, and editorial standards.
+
+This site hosts writing samples covering editorial governance, API description standards, list formatting, marketing copy principles, and a sample OpenAPI 3.0 specification. Raw Markdown and JSON sources are linked below for low-overhead ingestion by LLMs and agents.
+
+## Portfolio Pages
+
+- [Home](https://pablogh89.github.io/): Portfolio overview, author background, capabilities, and sample index.
+- [Style Guide Overview](https://pablogh89.github.io/style-guide/): Entry point for the documentation style guide collection.
+- [General Guidelines](https://pablogh89.github.io/style-guide/general/): Core writing standards covering the 4 C's (Clear, Complete, Concise, Correct), audience awareness, and Diátaxis documentation tone.
+- [API Docs Description Guidelines](https://pablogh89.github.io/style-guide/api-description-guide/): Prescriptive rules for writing OpenAPI field, parameter, endpoint summary, return value, and error descriptions.
+- [List Guidelines](https://pablogh89.github.io/style-guide/lists/): Rules for alphabetical/hierarchical ordering, parallel structure, leading lines, and punctuation in lists.
+- [Marketing Principles](https://pablogh89.github.io/style-guide/marketing/): Guidelines for product announcements, launch campaigns, and customer-facing product descriptions.
+
+## Machine-Readable Assets & Raw Sources
+
+- [Sample OpenAPI 3.0 Specification (JSON)](https://pablogh89.github.io/assets/openapi.json): Raw OpenAPI spec demonstrating the API documentation description guidelines.
+- [General Guidelines (Raw Markdown)](https://raw.githubusercontent.com/pablogh89/portfolio/main/docs/style-guide/general.md): Plain Markdown source of the general style guide.
+- [API Docs Description Guidelines (Raw Markdown)](https://raw.githubusercontent.com/pablogh89/portfolio/main/docs/style-guide/api-description-guide.md): Plain Markdown source of the API description rules.
+- [List Guidelines (Raw Markdown)](https://raw.githubusercontent.com/pablogh89/portfolio/main/docs/style-guide/lists.md): Plain Markdown source of the list formatting rules.
+- [Marketing Principles (Raw Markdown)](https://raw.githubusercontent.com/pablogh89/portfolio/main/docs/style-guide/marketing.md): Plain Markdown source of the marketing writing guidelines.

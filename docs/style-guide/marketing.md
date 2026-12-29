@@ -1,3 +1,6 @@
+---
+description: Guidelines for product announcements, launch campaigns, and customer-facing product descriptions. Includes do's and don'ts.
+---
 # Marketing Principles
 
 Follow these guidelines when writing marketing-related texts.

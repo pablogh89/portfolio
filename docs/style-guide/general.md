@@ -1,12 +1,15 @@
-# General Guidelines 
+---
+description: Core writing standards covering the 4 C's of documentation (Clear, Complete, Concise, Correct), audience awareness, and Diátaxis documentation tone. Includes an example of technical diagrams rendered using kroki.
+---
+# General Guidelines
 
-Follow these guidelines when writing any documentation-related text: 
+Follow these guidelines when writing any documentation-related text:
 
-## The four C’s 
+## The four C’s
 
-Make sure your documentation complies with the following requirements: 
+Make sure your documentation complies with the following requirements:
 
-- **Clear**: Write with your target audience in mind, but keep it approachable by avoiding idioms, uncommon terms, and complicated sentences. 
+- **Clear**: Write with your target audience in mind, but keep it approachable by avoiding idioms, uncommon terms, and complicated sentences.
 
     ??? tip "Do’s and Don'ts"
 
@@ -18,7 +21,7 @@ Make sure your documentation complies with the following requirements:
         - **Do** use the active voice whenever possible. Passive voice sentences usually omit the agent (the party that performs the action) and are sometimes longer or harder to understand that active voice sentences. 
         - **Don’t** use idioms that might confuse unfamiliar readers. For example, don’t rewrite this guideline as *Idioms can be a red herring*. 
 
-- **Complete**: Write all the information that the reader needs. Include links to relevant sources when necessary and avoid using ellipsis ``...`` or the word ``etc``. 
+- **Complete**: Write all the information that the reader needs. Include links to relevant sources when necessary and avoid using ellipsis ``...`` or the word ``etc``.
 
     ??? tip "Do’s and Don'ts"
 
@@ -29,7 +32,7 @@ Make sure your documentation complies with the following requirements:
         - **Do** mention the output of the operations that you describe in your how-to guides. That way the reader knows what to expect at the end.
         - **Don’t** leave important information for the reader to imply. For example, don’t use incomplete lists like *"(JAN, FEB, MAR, etc.)"*  
 
-- **Concise**: Write only the information that will generate value to the reader. Strive to provide your readers with the information that they need to perform their role. 
+- **Concise**: Write only the information that will generate value to the reader. Strive to provide your readers with the information that they need to perform their role.
 
     ??? tip "Do’s and Don'ts"
 
@@ -38,7 +41,7 @@ Make sure your documentation complies with the following requirements:
         - **Do** start your descriptions with a noun instead of repeating the term or starting with ``It is`` or `This item`. For example: *"**Weight**: Number from 0 to 1 that indicates the percentual impact of the concept on the final sum. Where 0 is 0% and 1 is 100%"*.
         - **Don’t** include information that is irrelevant to the reader. For example, you can rewrite the sentence *"When you click the Search button, the system performs an SQL query on three different tables from the database to find items that match your search criteria.”* as *“Click Search to find items that match your search criteria.”* 
 
-- **Correct**: Write information that know is accurate. Always review the information with an SME (Subject Matter Expert) and never include assumptions. 
+- **Correct**: Write information that know is accurate. Always review the information with an SME (Subject Matter Expert) and never include assumptions.
 
     ??? tip "Do’s and Don'ts"
 

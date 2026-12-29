@@ -1,3 +1,6 @@
+---
+description: Prescriptive rules for writing OpenAPI field, parameter, endpoint summary, return value, and error descriptions. Including examples and a complete sample using SwaggerUI.
+---
 # API Docs Description Guidelines
 
 This document defines the guidelines that you must follow while writing descriptions for API documentation. At the end of the document, you can find a [Sample Specification](#sample-specification) with description examples that follow these guidelines.

@@ -1,8 +1,12 @@
-# Getting Started
+---
+description: Technical writing portfolio of Pablo Luis Gómez Hernández featuring editorial style guides, API documentation guidelines, and OpenAPI specifications.
+---
 
-Welcome to my documentation text portfolio.
+# How-to Guide Sample
 
-Here you can find some text samples to review my writing style. Follow this guide to set up the project.
+Here you can find a sample of my writing style in a step-by-step how-to guide. This guide illustrates the steps to run this portfolio locally.
+
+Follow this guide to set up the project.
 
 ## Prerequisites
 

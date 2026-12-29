@@ -1,6 +1,9 @@
-# Lists 
+---
+description: Rules for alphabetical/hierarchical ordering, parallel structure, leading lines, and punctuation in lists. Includes examples.
+---
+# Lists
 
-Follow these guidelines to document lists correctly: 
+Follow these guidelines to document lists correctly:
 
 - **Alphabetical order**: Make sure that bullet lists are ordered alphabetically unless they have a hierarchical order that does not involve sequence.
 
